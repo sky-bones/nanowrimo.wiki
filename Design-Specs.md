@@ -18,4 +18,4 @@ The wireframes are included in the design folder. please download and look them 
 * NOTE: there are a few read-mores, and on desktop they need to be shown. on tablet and mobile, they can be hidden. The ONLY exception is the regions. 
 
 ## Logo
-The design folder has an ai and a svg of the logo - please use accordingly. 
+The design folder has an ai - please export accordingly. 
