@@ -3,11 +3,11 @@
 ## Colours 
 In the design folder in the google drive, the folder called logo and colour palette has all the assets. 
 
-* Dark Blue: hex: #005352
-* Light Blue: hex: #73dad2
-* Red: hex: #dd1945
-* Yellow: hex: #fdc46e
-* Grey/White: hex: #e6e6e6
+* $DarkTeal: hex: #005352
+* $LightTeal: hex: #73dad2
+* $DarkPink: hex: #dd1945
+* $Golden: hex: #fdc46e
+* $Grey: hex: #e6e6e6
 
 ## Fonts 
 We will be using the font Raleway. The hierarchy is listed in the style tile. 
