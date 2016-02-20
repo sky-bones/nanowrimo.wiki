@@ -19,3 +19,7 @@ The wireframes are included in the design folder. please download and look them 
 
 ## Logo
 The design folder has an ai file and svg's. 
+
+## Final Documents 
+The Wireframe is within the wireframe folder - final wireframe. it includes the Skip links
+The Style tile is in the style tile folder - final style tile. A second document will be uploaded with styles for the skip links. 
