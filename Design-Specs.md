@@ -23,7 +23,7 @@ The wireframes are included in the design folder. please download and look them 
 The design folder has an ai file and svg's. 
 
 ##Fontastic Link
-<link href="https://file.myfontastic.com/ByYgcfmddFUXmrFSe9SRAH/icons.css" rel="stylesheet">
+`<link href="https://file.myfontastic.com/ByYgcfmddFUXmrFSe9SRAH/icons.css" rel="stylesheet">`
 
 ## Final Documents 
 The Wireframe (includes the plain wire frames and the colour ones) 
