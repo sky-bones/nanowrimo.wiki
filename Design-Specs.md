@@ -21,8 +21,9 @@ The wireframes are included in the design folder. please download and look them 
 The design folder has an ai file and svg's. 
 
 ##Fontastic Link
-(coming soon) 
+<link href="https://file.myfontastic.com/ByYgcfmddFUXmrFSe9SRAH/icons.css" rel="stylesheet">
 
 ## Final Documents 
-The Wireframe is within the - wireframe folder - final wireframe. it includes the Skip links.
-The Style tile is in the - style tile folder - final style tile. A second document will be uploaded with styles for the skip links. 
+The Wireframe (includes the plain wire frames and the colour ones) 
+![](https://drive.google.com/file/d/0B21yFTOS5U_iRldLUktEY0dSWUk/view)
+The Style Tile (includes the style tile, and the skip links) 
